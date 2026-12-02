@@ -1,6 +1,6 @@
 # sat-qbank-exporter
 
-Local-first SAT question bank exporter — generate PDFs via CLI with Vercel frontend and Render worker in offline-capable workflows.
+Turn the College Board SAT question bank into printable practice-set PDFs on your own machine: pick section, domains, skills, difficulty and count. Node.js CLI with Playwright Chromium rendering; hosting optional.
 
 [한국어](README.ko.md)
 

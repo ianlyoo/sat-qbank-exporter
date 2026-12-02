@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5438/crossref",
   "@type": "SoftwareSourceCode",
   "name": "sat-qbank-exporter",
-  "description": "Local-first SAT question bank exporter — generate PDFs via CLI with Vercel frontend and Render worker in offline-capable workflows.",
+  "description": "Turn the College Board SAT question bank into printable practice-set PDFs on your own machine: pick section, domains, skills, difficulty and count. Node.js CLI with Playwright Chromium rendering; hosting optional.",
   "version": "0.1.0",
   "license": "https://spdx.org/licenses/MIT",
   "codeRepository": "https://github.com/ianlyoo/sat-qbank-exporter",
@@ -13,14 +13,14 @@
     {
       "@type": "Person",
       "givenName": "Ian",
-      "familyName": "Yoo",
+      "familyName": "Lyoo",
       "alternateName": "ianlyoo"
     }
   ],
   "provider": {
     "@type": "Person",
     "givenName": "Ian",
-    "familyName": "Yoo",
+    "familyName": "Lyoo",
     "alternateName": "ianlyoo"
   },
   "programmingLanguage": "JavaScript",
